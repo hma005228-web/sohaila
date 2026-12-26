@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0a26">
+<meta name="robots" content="noindex, nofollow">
+<title>A Christmas Gift From My Heart</title>
+<link rel="icon" href="assets/icons/heart.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<header id="nav" class="nav" hidden>
+  <a class="logo" href="#home" aria-label="Home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27C5 20 3 13 7 8.5c3-3 7-2 9 2 2-4 6-5 9-2C29 13 27 20 16 27z"/></svg>
+  </a>
+  <button id="menuBtn" class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav aria-label="Main">
+    <ul id="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#wish">Make a Wish</a></li>
+      <li><a href="#meet">Until We Meet</a></li>
+      <li><a href="#reasons">Reasons to Smile</a></li>
+      <li><a href="#letter">A Letter for You</a></li>
+      <li id="roseLink" hidden><a href="#rose">Final Surprise 🌹</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <!-- 1 -->
+  <section id="tree" class="scene" aria-labelledby="treeTitle">
+    <div class="backdrop" data-scenery="village"></div>
+    <h1 id="treeTitle" class="brand">A Christmas Gift<br>From My Heart ❤️</h1>
+    <div id="treeStage" class="stage" role="img" aria-label="A Christmas tree being decorated"></div>
+    <div class="tree-foot">
+      <p id="treeStatus" aria-live="polite">Something is growing…</p>
+      <div class="progress" aria-hidden="true"><i id="treeBar"></i></div>
+      <p id="treeGreeting" class="greeting" aria-live="polite"></p>
+      <button id="skipTree" class="text-btn" type="button">Skip</button>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="time" class="scene" hidden aria-labelledby="timeTitle">
+    <div class="backdrop" data-scenery="forest"></div>
+    <div class="wrap center">
+      <p class="brand small">A Christmas Gift From My Heart ❤️</p>
+      <h1 id="timeTitle" tabindex="-1">Do you remember<br>the day our story began?</h1>
+      <div class="counter" role="timer" aria-label="Time since we met">
+        <div><b id="cDays">0</b><span>Days</span></div>
+        <div><b id="cHours">00</b><span>Hours</span></div>
+        <div><b id="cMinutes">00</b><span>Minutes</span></div>
+        <div><b id="cSeconds">00</b><span>Seconds</span></div>
+      </div>
+      <p class="lead">Every second since I met you<br>has its own meaning. ❤️</p>
+      <a class="btn" href="#home">Continue</a>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="home" class="scene" hidden aria-labelledby="homeTitle">
+    <div class="backdrop" data-scenery="village"></div>
+    <div class="wrap center">
+      <h1 id="homeTitle" tabindex="-1">A Gift From My Heart ❤️</h1>
+      <p class="lead">Click on a gift and discover a special message…</p>
+      <div id="gifts" class="gifts"></div>
+      <a class="btn ghost" href="#wish">Make a Wish</a>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="wish" class="scene" hidden aria-labelledby="wishTitle">
+    <div class="backdrop" data-scenery="forest"></div>
+    <div class="wrap center">
+      <h1 id="wishTitle" tabindex="-1">Make a Wish ❤️</h1>
+      <p class="ar ar-big" lang="ar" dir="rtl">تمني أمنية.. وأنا عيوني ليكي</p>
+      <p class="ar" lang="ar" dir="rtl">اطلبي وتمني، وأنا عيوني ليكي.</p>
+      <div class="wish-layout">
+        <div class="globe" aria-hidden="true">
+          <div class="glass"><canvas id="globeSnow" width="300" height="300"></canvas><span class="globe-star"></span></div>
+          <div class="globe-base"></div>
+          <p class="tag">Your wish matters… ❤️</p>
+        </div>
+        <div class="wish-panel">
+          <form id="wishForm" novalidate>
+            <label for="wishText" class="sr">Your wish</label>
+            <textarea id="wishText" name="wish" rows="5" maxlength="2000" dir="auto" autocomplete="off" placeholder="Write your wish here..." aria-describedby="wishStatus"></textarea>
+            <input type="text" name="_gotcha" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button id="sendBtn" class="btn" type="submit">Send ✨</button>
+            <p id="wishStatus" class="status" role="status" aria-live="polite"></p>
+          </form>
+          <div id="wishDone" class="done" hidden tabindex="-1">
+            <span class="big-heart" aria-hidden="true">♥</span>
+            <p>Your wish has been received ❤️</p>
+            <button id="again" class="text-btn" type="button">Write another wish</button>
+          </div>
+        </div>
+      </div>
+      <a class="btn ghost" href="#meet">Until We Meet</a>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="meet" class="scene" hidden aria-labelledby="meetTitle">
+    <div class="moon-scene" id="moonScene" aria-hidden="true"></div>
+    <div class="wrap center">
+      <h1 id="meetTitle" tabindex="-1">Until We Meet ❤️</h1>
+      <p class="ar ar-big" lang="ar" dir="rtl">والخير لسه جاي.. ❤️</p>
+      <div class="meet-space"></div>
+      <div class="note ar" lang="ar" dir="rtl">
+        <p>مش كل حاجة بتمشي زي ما بنتخيل..<br>بس المعزة الحقيقية بتفضل.<br>ولما نتقابل، يكون اللقا خفيف ومن القلب ❤️</p>
+      </div>
+      <a class="btn ghost" href="#reasons">Reasons to Smile</a>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section id="reasons" class="scene" hidden aria-labelledby="reasonsTitle">
+    <div class="backdrop" data-scenery="forest"></div>
+    <div class="wrap center">
+      <h1 id="reasonsTitle" tabindex="-1">Reasons to Smile ❤️</h1>
+      <p class="lead">Here are some reasons to keep smiling…</p>
+      <ul id="cards" class="cards"></ul>
+      <a class="btn ghost" href="#letter">A Letter for You</a>
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section id="letter" class="scene" hidden aria-labelledby="letterTitle">
+    <div class="backdrop" data-scenery="village"></div>
+    <div class="wrap center">
+      <h1 id="letterTitle" tabindex="-1">A Letter for You ❤️</h1>
+      <p class="lead">A little letter from my heart…</p>
+      <button id="envelope" class="envelope" type="button" aria-label="Open the letter">
+        <span class="env-back"></span>
+        <span class="env-paper"><i></i><i></i><i></i><i></i></span>
+        <span class="env-front"></span>
+        <span class="env-flap"></span>
+        <span class="seal"><i>♥</i><i>♥</i></span>
+      </button>
+      <button id="openLetter" class="btn" type="button">Open the letter ✉️</button>
+      <article id="paper" class="paper" hidden lang="ar" dir="rtl">
+        <div id="letterText" class="letter-text" aria-hidden="true"></div>
+        <div id="letterFull" class="sr"></div>
+        <button id="showAll" class="text-btn dark" type="button">اعرض الجواب كله</button>
+      </article>
+      <a id="toRose" class="btn" href="#rose" hidden>One last surprise 🌹</a>
+    </div>
+  </section>
+
+  <!-- 8 -->
+  <section id="rose" class="scene" hidden aria-labelledby="roseTitle">
+    <div class="rose-layout">
+      <div id="roseStage" class="stage" role="img" aria-label="A purple rose blooming inside a glass dome"></div>
+      <div class="final">
+        <h1 id="roseTitle" class="sr" tabindex="-1">Final Surprise</h1>
+        <div id="finalText" aria-live="polite"></div>
+        <div id="finalActions" class="final-actions">
+          <button id="replayRose" class="btn ghost" type="button">Watch it bloom again</button>
+          <a class="btn ghost" href="#home">Back to the gifts</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button id="modalClose" class="close" type="button" aria-label="Close">×</button>
+    <h2 id="modalTitle" lang="ar" dir="rtl"></h2>
+    <div id="modalText" class="modal-text ar" lang="ar" dir="rtl" tabindex="0"></div>
+  </div>
+</div>
+
+<noscript><p class="noscript">Please turn on JavaScript to open your gift ❤️</p></noscript>
+
+<script src="assets/vendor/three.min.js"></script>
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+<script src="js/tree-animation.js"></script>
+<script src="js/countdown.js"></script>
+<script src="js/gifts.js"></script>
+<script src="js/wishes.js"></script>
+<script src="js/reasons.js"></script>
+<script src="js/letter.js"></script>
+<script src="js/rose.js"></script>
+<script src="js/navigation.js"></script>
+</body>
+</html>

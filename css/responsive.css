@@ -1,0 +1,36 @@
+/* phones and portrait tablets: collapsible menu */
+@media (max-width:860px){
+  .menu-btn{display:block}
+  .nav nav{position:absolute;top:100%;inset-inline:0;display:none;background:rgba(14,8,34,.97);border-bottom:1px solid #ff9fc055;max-height:75dvh;overflow:auto}
+  .nav.open nav{display:block}
+  .nav ul{flex-direction:column;align-items:center;gap:0;padding:8px 0 16px}
+  .nav ul a{min-height:52px;font-size:1.05rem}
+  .gifts{display:grid;grid-template-columns:1fr 1fr;justify-items:center;align-items:end;max-width:460px}
+}
+@media (max-width:700px){
+  .wrap{justify-content:flex-start}
+  .wish-layout{grid-template-columns:1fr;gap:20px}
+  .globe{order:2}
+  .glass{width:170px}
+  .gifts{display:grid;grid-template-columns:1fr 1fr;justify-items:center;align-items:end;gap:8px;max-width:420px;margin-top:20px}
+  .gift{--s:min(29vw,128px)}
+  .gift.g0{--s:min(32vw,142px)}
+  .gift.g2{--s:min(27vw,118px)}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #time .wrap,#letter .wrap{justify-content:center}
+}
+@media (min-width:900px) and (orientation:landscape){
+  .rose-layout{grid-template-columns:1.2fr 1fr;grid-template-rows:minmax(0,1fr)}
+}
+/* short landscape phones */
+@media (max-height:500px) and (orientation:landscape){
+  #tree{min-height:320px}
+  #tree .brand{display:none}
+  #tree .stage{inset:0 30% 0 0}
+  .tree-foot{left:68%;top:35%;bottom:auto}
+  .wrap{justify-content:flex-start;padding-top:80px}
+  #time .brand{display:none}
+  .counter{margin-top:14px}
+  .rose-layout{height:auto;min-height:100dvh;grid-template-columns:1fr 1fr;grid-template-rows:80dvh}
+  .meet-space{height:80dvh}
+}
